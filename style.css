@@ -1,0 +1,36 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color: whitesmoke;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color:  inherit;
+}
+
+.header {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+ .logo {
+    font-weight: 900;
+    font-size: 24px;
+ }
+
+ .header-links {
+    display: flex;
+    gap: 8px;
+    font-weight: 300;
+    font-size: 12px;
+ }
