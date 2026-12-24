@@ -1,0 +1,1 @@
+This project is to create a landing page for the Odin Project Landing Page: https://raw.githubusercontent.com/TheOdinProject/curriculum/81a5d553f4073e593d23a6ab00d50eef8620796d/foundations/html_css/project/imgs/01.png
