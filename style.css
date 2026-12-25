@@ -20,8 +20,12 @@ a {
     background-color: #1F2937;
     color: #F9FAF8;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
     align-items: center;
+    /* box-sizing: border-box; */
+    height: 40px;
+    padding-left: 75px;
+    padding-right: 75px;
 }
  .logo {
     font-weight: 900;
@@ -33,4 +37,50 @@ a {
     gap: 8px;
     font-weight: 300;
     font-size: 12px;
+ }
+ 
+ .hero {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 75px;
+    gap:  20px;
+    max-height: 500px;
+}
+
+ .hero-left {
+    flex: 1;
+
+ }
+
+.hero-header {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero-text {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.hero-button {
+    background-color: #3882F6;
+    color: #E5E7EB;
+    
+}
+
+ .hero-right {
+    flex: 1;
+    text-align:end;
+    margin: 0px;
+    padding: 0px;
+ }
+ 
+ img {
+    max-width: 100%;
+    max-height: 400px;
+
  }
