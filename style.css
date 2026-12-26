@@ -174,3 +174,12 @@ img {
     height: 30px;
     width: 90px;
 }
+
+.footer {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    padding:  12px 200px;
+    text-align: center;
+    font-size: 12px;
+    margin-top: auto;
+}
