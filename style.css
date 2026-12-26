@@ -129,15 +129,21 @@ img {
 }
 
 .section-2 {
-    padding: 48px;
+    padding: 48px 18vw;
     margin: 0px;
     background-color: #E5E7EB;
 }
 
 .section-2-quote {
-    background-color: #E5E7EB;
     font-size: 36px;
     color: #1F2937;
     font-weight: 300;
     font-style: italic;
+}
+
+.section-2-source {
+    font-size: 30px;
+    color: #1F2937;
+    font-weight: 800;
+    text-align: right;
 }
