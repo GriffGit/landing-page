@@ -29,14 +29,14 @@ a {
 }
  .logo {
     font-weight: 900;
-    font-size: 24px;
+    font-size: clamp(12px, 4vw, 24px);
  }
 
  .header-links {
     display: flex;
     gap: 8px;
     font-weight: 300;
-    font-size: 12px;
+    font-size: clamp(6px, 2vw, 12px);
  }
  
  .hero {
