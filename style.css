@@ -57,18 +57,24 @@ a {
  }
 
 .hero-header {
-    font-size: 48px;
+    font-size: clamp(24px, 4vw, 48px);
     font-weight: 900;
 }
 
 .hero-text {
-    font-size: 18px;
+    font-size: clamp(9px, 2vw, 18px);
     color: #E5E7EB;
 }
 
 .hero-button {
     background-color: #3882F6;
     color: #E5E7EB;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    height: 26px;
+    width: 90px;
+    margin-top: 8px;
     
 }
 
